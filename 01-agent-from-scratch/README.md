@@ -471,7 +471,7 @@ from one folder too high.*
 - Python 3.13+ refused the same CA for lacking a "key usage" label. The code
   relaxes only that rule; the chain and the address are still checked.
 - The first display test crashed on Windows' old text encoding, which cannot
-  print `✓`. The display now forces UTF-8.
+  print ``. The display now forces UTF-8.
 - My laptop could not find `DC01.corp.biirabank.com`: "DNS name does not exist".
   It asks public DNS, and the domain's internal names are published only on
   DC01. A one-line `hosts` entry fixes it for this laptop; the lasting fix is
